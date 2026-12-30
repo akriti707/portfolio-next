@@ -3,7 +3,7 @@ import "./globals.css";
 import { SpeedInsights } from "@vercel/speed-insights/next"
 
 export const metadata = {
-  metadataBase: new URL("https://your-portfolio.vercel.app"),
+  metadataBase: new URL("https://portfolio-next-two-eta.vercel.app/"),
 
   title: {
     default: "Akriti Shrivastava | Frontend Developer",
